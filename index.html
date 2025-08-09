@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KYY PAYMENT</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+    body {
+      margin: 0;
+      padding: 30px 15px;
+      font-family: 'Share Tech Mono', monospace;
+      background: #000;
+      color: #00ff99;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background-image: linear-gradient(to bottom, #000000, #001a00);
+      animation: matrixScroll 30s linear infinite;
+    }
+
+    @keyframes matrixScroll {
+      from { background-position: 0 0; }
+      to { background-position: 0 1000px; }
+    }
+
+    h1 {
+      color: #00ffcc;
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .thumbnail {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00ff99;
+      margin: 20px 0;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+      max-width: 350px;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: rgba(0, 30, 0, 0.6);
+      border: 1px solid #00ff99;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 0 15px #004d26;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+      background: rgba(0, 50, 0, 0.7);
+      transform: scale(1.03);
+    }
+
+    .product-title {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    .price {
+      font-size: 0.95em;
+      margin: 6px 0;
+      color: #66ffcc;
+    }
+
+    .product-detail {
+      display: none;
+      margin-top: 8px;
+      font-size: 0.85em;
+      color: #99ffcc;
+      white-space: pre-line;
+    }
+
+    button {
+      background-color: #00ff99;
+      color: black;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-family: inherit;
+      box-shadow: 0 0 10px #00ff99;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    hr {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #004400;
+      margin: 30px 0;
+    }
+
+    .note {
+      color: #ccc;
+      font-size: 0.9em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Kyy Official Payment</h1>
+  <img src="https://files.catbox.moe/4jlsn1.jpg" class="thumbnail" />
+
+  <!-- QRIS & DUKUNGAN -->
+  <div class="section">
+    <button onclick="window.open('https://files.catbox.moe/7y2qhj.jpg', '_blank')">QRIS</button>
+    <button onclick="event.preventDefault()">DANA: 081233506197</button>
+    <button onclick="event.preventDefault()">GOPAY: 081233506197</button>
+  </div>
+  <div class="note">Atas Nama: <strong>SALXXX</strong></div>
+
+  <hr />
+
+  <!-- Produk Section -->
+  <div class="section">
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Partner Kyy</div>
+      <div class="price">Rp20.000 - Rp50.000</div>
+      <div class="product-detail">
+Partner: Rp20.000
+Benefit:
+- Dapatkan Function Dan Base Bug
+- Dapatkan Murbug 1 Bulan 
+- Dapatkan Sc X-Moon No Up
+- Dapatkan Sc Lain"
+
+Owner: Rp50.000
+Benefit:
+- Dapatkan Function Dan Base Bug
+- Dapatkan Murbug 1 Bulan 
+- Dapatkan Sc X-Moon No Up
+- Dapatkan Sc Lain"
+- Dapatkan Admin Murbug
+- Dapatkan Reseller Sc X-Moon
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Mursc By Kyy Official</div>
+      <div class="price">Rp20.000</div>
+      <div class="product-detail">
+Benefit Murbug:
+- Bisa Bug Sepuasnya
+- Bisa Bug Riper,Guru, Dll
+
+Benefit Mursc:
+- Free Function
+- Free Base Wa/Tele
+- Free Tutor
+      </div>
+    </div>
+    
+      <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Murbug Script Void Strom</div>
+      <div class="price">Rp10.000 - Rp20.000</div>
+      <div class="product-detail">
+Price: 
+Rp10.000 = 1 Bulan
+Rp15.000 = 2 Bulan
+Rp20.000 = Permanent
+
+Benefit:
+- Bisa Bug Sepuasnya
+- Bisa Bug Guru,Teman,Kepala Sekolah
+- Sender Kenon? Ada Banyak Nomer
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Seller X-Moon Infinity</div>
+      <div class="price">Rp35.000 - Rp90.000</div>
+      <div class="product-detail">
+Resseler : Rp35.000
+Benefit:
+- Free Up Permanent
+- Bisa Jual Script
+- Akses Database
+- Masuk Gb Seller
+
+Owner : Rp50.000
+Benefit:
+- Free Up Permanent
+- Bisa Jual Script
+- Akses Database
+- Masuk Gb Seller
+- Free Murbug 1 Bulan
+
+Partner : Rp75.000
+Benefit:
+- Free Up Permanent
+- Bisa Jual Script
+- Akses Database
+- Masuk Gb Seller
+- Free Murbug Permanent
+- Free Admin Saluran Gw
+- Free PT Gw
+
+Modz : Rp90.000
+Benefit:
+- Free Up Permanent
+- Bisa Jual Script
+- Akses Database
+- Masuk Gb Seller
+- Free Admin Murbug Permanent
+- Free Admin Saluran Gw
+- Free Sc No Enc
+- Free Owner Gw
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Script Bug X-Moon Infinity</div>
+      <div class="price">Rp20.000</div>
+      <div class="product-detail">
+Benefit:
+- Force Close 
+- Force Close (Beta)
+- Crash Invis Ios
+- Delay (Beta)
+
+Keamanan:
+- Enc Hard
+- Database
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Panel Unli</div>
+      <div class="price">Rp5.000</div>
+      <div class="product-detail">
+Spek Panel R16 C8, Udah Pasti Anti Lag Ya Wak
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Ress,Adp,PT Panel</div>
+      <div class="price">Rp8.000 - Rp15.000</div>
+      <div class="product-detail">
+Ress Panel : Rp8.000
+Admin Panel : Rp13.000
+PT Panel : Rp15.000
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleDetail(card) {
+      const detail = card.querySelector('.product-detail');
+      detail.style.display = detail.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
